@@ -1,0 +1,128 @@
+{
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold tracking-tight",
+        "body_large": "text-lg leading-relaxed",
+        "body_default": "text-base leading-relaxed text-slate-600",
+        "caption": "text-sm text-slate-500 uppercase tracking-wider"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0F766E",
+          "foreground": "#FFFFFF",
+          "hover": "#115E59"
+        },
+        "secondary": {
+          "DEFAULT": "#F1F5F9",
+          "foreground": "#0F172A"
+        },
+        "accent": {
+          "DEFAULT": "#F97316",
+          "foreground": "#FFFFFF"
+        },
+        "background": "#FFFFFF",
+        "surface": "#F8FAFC",
+        "border": "#E2E8F0",
+        "muted": "#94A3B8"
+      },
+      "usage": {
+        "primary_action": "bg-[#0F766E] text-white hover:bg-[#115E59]",
+        "secondary_action": "bg-slate-100 text-slate-900 hover:bg-slate-200",
+        "alert": "text-orange-600 bg-orange-50 border-orange-200",
+        "success": "text-emerald-600 bg-emerald-50 border-emerald-200"
+      }
+    },
+    "layout": {
+      "spacing": {
+        "container_padding": "p-6 md:p-8 lg:p-12",
+        "section_gap": "gap-8 md:gap-12",
+        "component_gap": "gap-4"
+      },
+      "grid_systems": {
+        "dashboard_client": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-6",
+        "dashboard_clinic": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4",
+        "form_layout": "grid grid-cols-1 md:grid-cols-2 gap-6"
+      },
+      "containers": {
+        "card": "bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow duration-200",
+        "glass_panel": "bg-white/80 backdrop-blur-xl border border-white/20 shadow-lg"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "h-10 px-6 rounded-full font-medium transition-all active:scale-95",
+        "ghost": "hover:bg-slate-100 text-slate-600 hover:text-slate-900"
+      },
+      "inputs": {
+        "default": "h-10 rounded-lg border-slate-200 focus:ring-2 focus:ring-[#0F766E]/20 focus:border-[#0F766E] transition-all"
+      },
+      "cards": {
+        "stat_card": "p-6 flex flex-col gap-2",
+        "appointment_card": "p-4 border-l-4 border-[#0F766E] bg-slate-50"
+      }
+    },
+    "motion": {
+      "transitions": "transition-all duration-200 ease-out",
+      "hover_lift": "hover:-translate-y-1 hover:shadow-lg",
+      "page_enter": "animate-in fade-in slide-in-from-bottom-4 duration-500"
+    }
+  },
+  "image_urls": {
+    "hero_bg": "https://images.unsplash.com/photo-1762625570087-6d98fca29531?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBtZWRpY2FsJTIwY2xpbmljJTIwaW50ZXJpb3IlMjBjbGVhbnxlbnwwfHx8fDE3NzMyNjgwNTh8MA&ixlib=rb-4.1.0&q=85",
+    "doctor_consultation": "https://images.unsplash.com/photo-1659353888477-6e6aab941b55?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwzfHxkb2N0b3IlMjBwYXRpZW50JTIwY29uc3VsdGF0aW9uJTIwZnJpZW5kbHl8ZW58MHx8fHwxNzczMjY4MDYyfDA&ixlib=rb-4.1.0&q=85",
+    "lab_equipment": "https://images.unsplash.com/photo-1682663947127-ac9d59d7f312?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBtZWRpY2FsJTIwbGFib3JhdG9yeSUyMGVxdWlwbWVudCUyMG1pY3Jvc2NvcGUlMjBjbGVhbnxlbnwwfHx8fDE3NzMyNjgwNzh8MA&ixlib=rb-4.1.0&q=85",
+    "login_bg": "https://images.unsplash.com/photo-1764727291644-5dcb0b1a0375?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBtZWRpY2FsJTIwY2xpbmljJTIwaW50ZXJpb3IlMjBjbGVhbnxlbnwwfHx8fDE3NzMyNjgwNTh8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "feature_specific_guidelines": {
+    "client_dashboard": {
+      "layout_mode": "Bento Grid (Mode A)",
+      "key_elements": [
+        "Welcome Message (Personalized)",
+        "Next Appointment (Prominent Card)",
+        "Recent Exams (List with Download Actions)",
+        "Quick Schedule Button (Floating or Top Right)"
+      ],
+      "visual_style": "Friendly, reassuring, use soft shadows and rounded corners."
+    },
+    "clinic_dashboard": {
+      "layout_mode": "High Density Grid (Mode B)",
+      "key_elements": [
+        "Patient Queue (Table/List)",
+        "Upload Zone (Drag & Drop Area - High Visibility)",
+        "Calendar Overview (Day/Week View)",
+        "Stats (Daily Appointments, Pending Results)"
+      ],
+      "visual_style": "Efficient, data-dense, use borders and clear separators."
+    },
+    "exam_upload": {
+      "interaction": "Drag and drop zone with progress bar",
+      "feedback": "Clear success/error toasts using Sonner",
+      "constraints": "Show file size limit (100MB) and allowed types (PDF)"
+    }
+  },
+  "universal_guidelines": [
+    "Use 'Manrope' for all headings to give a modern, clean medical feel.",
+    "Use 'Inter' for body text to ensure maximum legibility for medical data.",
+    "Primary color is Deep Teal (#0F766E). Use it for primary actions and active states.",
+    "Avoid pure black. Use Slate-900 (#0F172A) for text.",
+    "All interactive elements must have a hover state (brightness-110 or bg-opacity change).",
+    "Use 'sonner' for all toast notifications (success, error, info).",
+    "Ensure all inputs have a clear focus ring (ring-2 ring-teal-500/20).",
+    "Do NOT use gradients for backgrounds. Use solid colors or subtle noise textures.",
+    "For the 'Upload' area, use a dashed border with a subtle background color (slate-50).",
+    "Add 'data-testid' to all interactive elements (buttons, inputs, links) for testing.",
+    "Use 'lucide-react' for icons. Keep them simple and consistent in size (w-5 h-5 usually).",
+    "Mobile responsiveness is critical. Stack grids to 1 column on mobile.",
+    "Do not use transparent backgrounds for dropdowns or modals. Use solid white with shadow."
+  ]
+}
